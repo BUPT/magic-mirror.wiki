@@ -1,3 +1,9 @@
+# [huan] Please record all the meeting records to our [Meeting Notes](https://docs.google.com/document/d/1OWBVUvM3lQrwOURdhEGgvR4xaVCc5ZG1F4D7MR3jKFQ/edit#) from online Google Docs, because we should keep all the discussion at the same place for easy reading and review.
+
+Thanks!
+
+
+
 ## 2019.9.20 
 本周组内会议内容:
 > 与会人员:林博,陈光,刘云,段嘉铭
