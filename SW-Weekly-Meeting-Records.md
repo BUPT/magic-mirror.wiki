@@ -2,7 +2,9 @@
 
 Thanks!
 
+——————————
 
+### [Ming] We also think this suggestion sounds great and moved the note below to the doc~
 
 ## 2019.9.20 
 本周组内会议内容:
